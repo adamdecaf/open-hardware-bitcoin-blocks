@@ -74,6 +74,7 @@
     "timestamp": 1797400569,
     "hash": "00000000000000000001ce08f8705e2b3317365177b1c618a822074d98675fb1",
     "link": "https://mempool.space/block/00000000000000000001ce08f8705e2b3317365177b1c618a822074d98675fb1",
-    "miner": "bitaxe"
+    "miner": "bitaxe_gt",
+    "details": "Public Pool. ~2.4 TH/s Bitaxe, per @SoloSatoshi."
   }
 ]
