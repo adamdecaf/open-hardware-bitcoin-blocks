@@ -68,5 +68,12 @@
     "link": "https://mempool.space/block/00000000000000000000f4f8c91a6c400c42a40577fafa2ca2231d78f1955424",
     "miner": "bitaxe",
     "details": "Second block on hosted public pool."
+  },
+  {
+    "height": 980373,
+    "timestamp": 1797400569,
+    "hash": "00000000000000000001ce08f8705e2b3317365177b1c618a822074d98675fb1",
+    "link": "https://mempool.space/block/00000000000000000001ce08f8705e2b3317365177b1c618a822074d98675fb1",
+    "miner": "bitaxe"
   }
 ]
